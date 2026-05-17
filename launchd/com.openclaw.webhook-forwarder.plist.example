@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.openclaw.webhook-forwarder</string>
+  <key>WorkingDirectory</key><string>/Users/YOU/openclaw-webhook-forwarder</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/local/bin/node</string>
+    <string>/Users/YOU/openclaw-webhook-forwarder/src/index.js</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>WEBHOOK_TOKEN</key><string>replace-with-a-long-random-token</string>
+    <key>OPENCLAW_WEBHOOK_URL</key><string>http://127.0.0.1:18789/hooks/agent</string>
+    <key>OPENCLAW_HOOK_TOKEN</key><string>replace-if-your-openclaw-hook-requires-it</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/tmp/openclaw-webhook-forwarder.log</string>
+  <key>StandardErrorPath</key><string>/tmp/openclaw-webhook-forwarder.err.log</string>
+</dict>
+</plist>
+

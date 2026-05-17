@@ -1,0 +1,15 @@
+{
+  "name": "openclaw-webhook-forwarder",
+  "version": "1.0.0",
+  "description": "Secure local webhook forwarder for OpenClaw",
+  "main": "src/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "smoke-test": "bash smoke-test.sh"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
