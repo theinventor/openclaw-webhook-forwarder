@@ -16,6 +16,8 @@ npm install
 npm start
 ```
 
+Values in `.env.example` are placeholders only; keep real local secrets in `.env` or another local secret store and out of git.
+
 Generate a strong token with:
 
 ```bash
